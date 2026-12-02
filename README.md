@@ -36,7 +36,7 @@ Here are some ideas to get you started:
 <h3>About me</h3>
 <br>
 
-- 🎓 Currently pursuing **M.Sc in Artificial Intelligence Engineering** at **Universität Passau**, Germany
+- 🎓 Currently pursuing **M.Sc in Computer Science** at **Universität Passau**, Germany
 - 💼 **Software Engineer** at **Innoby GMBH**
 - 🚀 I build **AI-powered products** from Python backends and APIs to React/React Native frontends with LLM features
 - 🤖 Expert in **LLMs and Agentic AI** (RAG, vector databases, tools/functions, tracing and evaluation)
